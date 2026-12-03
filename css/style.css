@@ -146,14 +146,14 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .section-head p { color: var(--ink-soft); }
 
 /* Szakember-boltívek */
-.people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); list-style: none; padding: 0; margin: 0; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); list-style: none; padding: 0; margin: 0; }
 .person { display: flex; flex-direction: column; }
 .person img { border-radius: var(--arch); aspect-ratio: 3 / 4; object-fit: cover; width: 100%; background: var(--blush); }
 .person h3 { font-size: var(--step-1); margin: 1rem 0 0.2rem; }
 .person .role { color: var(--ink-soft); font-size: 0.98rem; margin: 0 0 0.8rem; flex-grow: 1; }
 .person .btn { align-self: flex-start; }
 .person .via { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 0.7rem; }
-@media (max-width: 900px) { .people { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.5rem; } }
+@media (max-width: 760px) { .people { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.5rem; } }
 @media (max-width: 420px) { .person .btn { width: 100%; text-align: center; } }
 
 /* Szalon */
@@ -164,13 +164,13 @@ p { margin: 0 0 1em; max-width: 66ch; }
 @media (max-width: 760px) { .salon { grid-template-columns: 1fr; } }
 
 /* Szolgáltatás-áttekintő */
-.areas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .area { text-decoration: none; color: var(--ink); }
 .area img { aspect-ratio: 1; object-fit: cover; border-radius: 0.4rem; width: 100%; }
 .area h3 { font-size: var(--step-1); margin: 0.9rem 0 0.3rem; }
 .area p { font-size: 0.97rem; color: var(--ink-soft); margin: 0; }
 .area:hover h3 { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.2em; }
-@media (max-width: 900px) { .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .areas { grid-template-columns: 1fr; } .area img { aspect-ratio: 16 / 9; } }
 
 /* Vélemények */
 .quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); margin: 0; padding: 0; list-style: none; }
